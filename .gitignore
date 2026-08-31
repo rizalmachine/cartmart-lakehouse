@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Generated demo data (recreated by data_gen)
+data/iceberg_warehouse/
+data/*.duckdb
+data/sellers.csv
+data/_events_wave*.csv
+!data/.gitkeep
